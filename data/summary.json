@@ -1,0 +1,101 @@
+{
+ "meta": {
+  "generated_at_utc": "2026-12-11T11:26:56Z",
+  "run_stamp": "20261211T112241Z",
+  "as_of_trade_date": "2026-12-11",
+  "shard_files": 10,
+  "downloaded_symbols": 525,
+  "miss_symbols": 0,
+  "kline_symbols": 117,
+  "period": "30mo",
+  "market": "HK",
+  "currency": "HKD",
+  "ma_long": 250,
+  "benchmark": "2800.HK",
+  "universe_excluded": 0,
+  "short_sell": {
+   "short_hits": 50,
+   "short_not_eligible": 0,
+   "short_unknown": 0,
+   "flags_as_of": "2026-12-04",
+   "flags_total": 3067,
+   "flags_eligible": 1064
+  }
+ },
+ "summary": {
+  "fake_breakout": {
+   "label": "假突破／破底翻",
+   "raw_hits": 37,
+   "ranked_hits": 37,
+   "patterns": {
+    "破底翻確認": 16,
+    "假突破確認": 21
+   },
+   "stats": {
+    "pool_in_shard": 525,
+    "liquid": 524,
+    "too_few_bars": 38,
+    "hits": 37
+   }
+  },
+  "pullback": {
+   "label": "破底翻回踩（回調買點）",
+   "raw_hits": 96,
+   "ranked_hits": 55,
+   "patterns": {
+    "破底翻回踩提醒": 37,
+    "假突破回抽提醒（做空）": 18
+   },
+   "stats": {
+    "pool_in_shard": 525,
+    "liquid": 524,
+    "too_few_bars": 49,
+    "hits": 96
+   }
+  },
+  "vcp": {
+   "label": "VCP／杯柄",
+   "raw_hits": 2,
+   "ranked_hits": 2,
+   "patterns": {
+    "VCP": 2
+   },
+   "stats": {
+    "pool_in_shard": 525,
+    "liquid": 524,
+    "too_few_bars": 55,
+    "hits": 2
+   }
+  },
+  "head_shoulder": {
+   "label": "雙頂雙底回調",
+   "raw_hits": 34,
+   "ranked_hits": 34,
+   "patterns": {
+    "雙頂→右側回調買點": 23,
+    "雙底→右肩回調賣點": 11
+   },
+   "stats": {
+    "pool_in_shard": 525,
+    "liquid": 524,
+    "too_few_bars": 13,
+    "hits": 34
+   }
+  },
+  "momentum": {
+   "label": "動量回調買點",
+   "raw_hits": 2,
+   "ranked_hits": 2,
+   "patterns": {
+    "動量回調買點（第2波段）": 1,
+    "動量回調買點（第1波段）": 1
+   },
+   "stats": {
+    "pool_in_shard": 525,
+    "liquid": 524,
+    "too_few_bars": 93,
+    "hits": 2
+   }
+  }
+ }
+}
