@@ -1,0 +1,113 @@
+{
+ "meta": {
+  "generated_at_utc": "2026-12-18T11:24:14Z",
+  "run_stamp": "20261218T112251Z",
+  "as_of_trade_date": "2026-12-18",
+  "shard_files": 10,
+  "downloaded_symbols": 474,
+  "miss_symbols": 0,
+  "kline_symbols": 57,
+  "period": "5y",
+  "market": "HK",
+  "currency": "HKD",
+  "ma_long": 250,
+  "benchmark": "2800.HK",
+  "universe_excluded": 0,
+  "short_sell": {
+   "short_hits": 26,
+   "short_not_eligible": 1,
+   "short_unknown": 0,
+   "flags_as_of": "2026-12-04",
+   "flags_total": 3067,
+   "flags_eligible": 1064
+  }
+ },
+ "summary": {
+  "fake_breakout": {
+   "label": "假突破／破底翻",
+   "raw_hits": 39,
+   "ranked_hits": 39,
+   "patterns": {
+    "假突破確認": 23,
+    "破底翻確認": 16
+   },
+   "stats": {
+    "pool_in_shard": 474,
+    "liquid": 472,
+    "too_few_bars": 27,
+    "hits": 39
+   }
+  },
+  "pullback": {
+   "label": "破底翻回踩（回調買點）",
+   "raw_hits": 10,
+   "ranked_hits": 9,
+   "patterns": {
+    "破底翻回踩提醒": 6,
+    "假突破回抽提醒（做空）": 3
+   },
+   "stats": {
+    "pool_in_shard": 474,
+    "liquid": 472,
+    "too_few_bars": 37,
+    "hits": 10
+   }
+  },
+  "vcp": {
+   "label": "VCP／杯柄",
+   "raw_hits": 7,
+   "ranked_hits": 7,
+   "patterns": {
+    "VCP": 7
+   },
+   "stats": {
+    "pool_in_shard": 474,
+    "liquid": 472,
+    "too_few_bars": 40,
+    "hits": 7
+   }
+  },
+  "head_shoulder": {
+   "label": "雙頂雙底回調",
+   "raw_hits": 0,
+   "ranked_hits": 0,
+   "patterns": {},
+   "stats": {
+    "pool_in_shard": 474,
+    "liquid": 472,
+    "too_few_bars": 8,
+    "hits": 0
+   }
+  },
+  "momentum": {
+   "label": "動量回調買點",
+   "raw_hits": 4,
+   "ranked_hits": 4,
+   "patterns": {
+    "動量回調買點（第1波段）": 2,
+    "動量回調買點（第2波段）": 2
+   },
+   "stats": {
+    "pool_in_shard": 474,
+    "liquid": 472,
+    "too_few_bars": 76,
+    "hits": 4
+   }
+  },
+  "bottom_base": {
+   "label": "底部橫盤/歷史低點base",
+   "raw_hits": 6,
+   "ranked_hits": 6,
+   "patterns": {
+    "底部橫盤·剛突破盤整區": 1,
+    "底部橫盤·中軸突破": 5
+   },
+   "stats": {
+    "pool_in_shard": 474,
+    "liquid": 472,
+    "too_few_bars": 67,
+    "hits": 6
+   }
+  }
+ }
+}
