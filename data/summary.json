@@ -1,0 +1,113 @@
+{
+ "meta": {
+  "generated_at_utc": "2026-12-25T11:02:47Z",
+  "run_stamp": "20261225T110143Z",
+  "as_of_trade_date": "2026-12-24",
+  "shard_files": 10,
+  "downloaded_symbols": 489,
+  "miss_symbols": 0,
+  "kline_symbols": 66,
+  "period": "5y",
+  "market": "HK",
+  "currency": "HKD",
+  "ma_long": 250,
+  "benchmark": "2800.HK",
+  "universe_excluded": 0,
+  "short_sell": {
+   "short_hits": 28,
+   "short_not_eligible": 0,
+   "short_unknown": 0,
+   "flags_as_of": "2026-12-04",
+   "flags_total": 3067,
+   "flags_eligible": 1064
+  }
+ },
+ "summary": {
+  "fake_breakout": {
+   "label": "假突破／破底翻",
+   "raw_hits": 43,
+   "ranked_hits": 43,
+   "patterns": {
+    "假突破確認": 23,
+    "破底翻確認": 20
+   },
+   "stats": {
+    "pool_in_shard": 489,
+    "liquid": 489,
+    "too_few_bars": 27,
+    "hits": 43
+   }
+  },
+  "pullback": {
+   "label": "破底翻回踩（回調買點）",
+   "raw_hits": 11,
+   "ranked_hits": 11,
+   "patterns": {
+    "假突破回抽提醒（做空）": 5,
+    "破底翻回踩提醒": 6
+   },
+   "stats": {
+    "pool_in_shard": 489,
+    "liquid": 489,
+    "too_few_bars": 36,
+    "hits": 11
+   }
+  },
+  "vcp": {
+   "label": "VCP／杯柄",
+   "raw_hits": 10,
+   "ranked_hits": 10,
+   "patterns": {
+    "VCP": 10
+   },
+   "stats": {
+    "pool_in_shard": 489,
+    "liquid": 489,
+    "too_few_bars": 41,
+    "hits": 10
+   }
+  },
+  "head_shoulder": {
+   "label": "雙頂雙底回調",
+   "raw_hits": 0,
+   "ranked_hits": 0,
+   "patterns": {},
+   "stats": {
+    "pool_in_shard": 489,
+    "liquid": 489,
+    "too_few_bars": 8,
+    "hits": 0
+   }
+  },
+  "momentum": {
+   "label": "動量回調買點",
+   "raw_hits": 4,
+   "ranked_hits": 4,
+   "patterns": {
+    "動量回調買點（第1波段）": 2,
+    "動量回調買點（第2波段）": 2
+   },
+   "stats": {
+    "pool_in_shard": 489,
+    "liquid": 489,
+    "too_few_bars": 76,
+    "hits": 4
+   }
+  },
+  "bottom_base": {
+   "label": "底部橫盤/歷史低點base",
+   "raw_hits": 8,
+   "ranked_hits": 8,
+   "patterns": {
+    "底部橫盤·中軸突破": 7,
+    "底部橫盤·剛突破盤整區": 1
+   },
+   "stats": {
+    "pool_in_shard": 489,
+    "liquid": 489,
+    "too_few_bars": 69,
+    "hits": 8
+   }
+  }
+ }
+}
