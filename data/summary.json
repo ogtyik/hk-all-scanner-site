@@ -1,0 +1,115 @@
+{
+ "meta": {
+  "generated_at_utc": "2027-01-01T19:10:30Z",
+  "run_stamp": "20270101T190857Z",
+  "as_of_trade_date": "2026-12-31",
+  "as_of_basis": "mode",
+  "benchmark_last_date": "2026-12-31",
+  "sessions_behind_benchmark": 0,
+  "last_dates": {
+   "2026-12-31": 48
+  },
+  "shard_files": 10,
+  "downloaded_symbols": 481,
+  "miss_symbols": 0,
+  "kline_symbols": 53,
+  "period": "5y",
+  "market": "HK",
+  "currency": "HKD",
+  "ma_long": 250,
+  "benchmark": "2800.HK",
+  "universe_excluded": 0,
+  "short_sell": {
+   "short_hits": 20,
+   "short_not_eligible": 1,
+   "short_unknown": 0,
+   "flags_as_of": "2027-01-04",
+   "flags_total": 3075,
+   "flags_eligible": 1078
+  }
+ },
+ "summary": {
+  "fake_breakout": {
+   "label": "假突破／破底翻",
+   "raw_hits": 39,
+   "ranked_hits": 39,
+   "patterns": {
+    "假突破確認": 19,
+    "破底翻確認": 20
+   },
+   "stats": {
+    "pool_in_shard": 481,
+    "liquid": 481,
+    "too_few_bars": 32,
+    "hits": 39
+   }
+  },
+  "pullback": {
+   "label": "破底翻回踩（回調買點）",
+   "raw_hits": 2,
+   "ranked_hits": 1,
+   "patterns": {
+    "假突破回抽提醒（做空）": 1
+   },
+   "stats": {
+    "pool_in_shard": 481,
+    "liquid": 481,
+    "too_few_bars": 38,
+    "hits": 2
+   }
+  },
+  "vcp": {
+   "label": "VCP／杯柄",
+   "raw_hits": 12,
+   "ranked_hits": 12,
+   "patterns": {
+    "VCP": 12
+   },
+   "stats": {
+    "pool_in_shard": 481,
+    "liquid": 481,
+    "too_few_bars": 45,
+    "hits": 12
+   }
+  },
+  "head_shoulder": {
+   "label": "雙頂雙底回調",
+   "raw_hits": 0,
+   "ranked_hits": 0,
+   "patterns": {},
+   "stats": {
+    "pool_in_shard": 481,
+    "liquid": 481,
+    "too_few_bars": 12,
+    "hits": 0
+   }
+  },
+  "momentum": {
+   "label": "動量回調買點",
+   "raw_hits": 0,
+   "ranked_hits": 0,
+   "patterns": {},
+   "stats": {
+    "pool_in_shard": 481,
+    "liquid": 481,
+    "too_few_bars": 80,
+    "hits": 0
+   }
+  },
+  "bottom_base": {
+   "label": "底部橫盤/歷史低點base",
+   "raw_hits": 9,
+   "ranked_hits": 9,
+   "patterns": {
+    "底部橫盤·中軸突破": 8,
+    "底部橫盤·剛突破盤整區": 1
+   },
+   "stats": {
+    "pool_in_shard": 481,
+    "liquid": 481,
+    "too_few_bars": 72,
+    "hits": 9
+   }
+  }
+ }
+}
